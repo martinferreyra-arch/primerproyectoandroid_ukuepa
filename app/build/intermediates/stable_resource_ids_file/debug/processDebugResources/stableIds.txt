@@ -1,0 +1,12 @@
+com.example.primerproyecto:drawable/background_android = 0x7f020000
+com.example.primerproyecto:string/enter = 0x7f050001
+com.example.primerproyecto:layout/activity_main = 0x7f040000
+com.example.primerproyecto:string/app_name = 0x7f050000
+com.example.primerproyecto:id/titleWelcome = 0x7f030001
+com.example.primerproyecto:id/btnEnter = 0x7f030000
+com.example.primerproyecto:drawable/background_original = 0x7f020001
+com.example.primerproyecto:dimen/button_text_size = 0x7f010000
+com.example.primerproyecto:dimen/top_margin = 0x7f010002
+com.example.primerproyecto:style/AppTheme = 0x7f060000
+com.example.primerproyecto:string/welcome = 0x7f050002
+com.example.primerproyecto:dimen/title_text_size = 0x7f010001

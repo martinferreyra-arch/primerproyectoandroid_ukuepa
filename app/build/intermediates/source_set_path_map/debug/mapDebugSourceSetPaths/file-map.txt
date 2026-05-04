@@ -1,0 +1,8 @@
+com.example.primerproyecto.app-pngs-0 C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\build\generated\res\pngs\debug
+com.example.primerproyecto.app-resValues-1 C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\build\generated\res\resValues\debug
+com.example.primerproyecto.app-updated_navigation_xml-2 C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\build\generated\updated_navigation_xml\debug
+com.example.primerproyecto.app-packageDebugResources-3 C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.primerproyecto.app-packageDebugResources-4 C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.primerproyecto.app-debug-5 C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.primerproyecto.app-debug-6 C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\debug\res
+com.example.primerproyecto.app-main-7 C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\res

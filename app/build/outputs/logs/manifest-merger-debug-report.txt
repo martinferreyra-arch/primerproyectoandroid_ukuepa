@@ -1,0 +1,49 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:1:1-13:12
+INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:1:1-13:12
+INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:1:1-13:12
+INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:1:1-13:12
+	package
+		INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:1:11-69
+application
+ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:2:5-12:19
+INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:2:5-12:19
+	android:extractNativeLibs
+		INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml
+	android:label
+		ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:4:9-41
+	android:allowBackup
+		ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:3:9-35
+	android:theme
+		ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:5:9-40
+activity#com.example.primerproyecto.MainActivity
+ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:6:9-11:20
+	android:exported
+		ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:6:48-71
+	android:name
+		ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:6:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:7:13-10:29
+action#android.intent.action.MAIN
+ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:8:17-69
+	android:name
+		ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:8:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:9:17-77
+	android:name
+		ADDED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml:9:27-74
+uses-sdk
+INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml
+INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\trabajo\Capacitacion\PrimerProyectoAndroid\app\src\main\AndroidManifest.xml

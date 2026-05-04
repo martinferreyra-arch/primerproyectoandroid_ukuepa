@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.primerproyecto.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\trabajo\\Capacitacion\\PrimerProyectoAndroid\\app\\src\\main\\res\\values\\dimens.xml",
+                    "from": {
+                        "startLines": "2,1,3",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "63,16,111",
+                        "endColumns": "47,46,41",
+                        "endOffsets": "106,58,148"
+                    },
+                    "to": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,103,150",
+                        "endColumns": "47,46,41",
+                        "endOffsets": "98,145,187"
+                    }
+                },
+                {
+                    "source": "C:\\trabajo\\Capacitacion\\PrimerProyectoAndroid\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "273"
+                    },
+                    "to": {
+                        "startLines": "8",
+                        "startColumns": "4",
+                        "startOffsets": "344",
+                        "endLines": "12",
+                        "endColumns": "12",
+                        "endOffsets": "601"
+                    }
+                },
+                {
+                    "source": "C:\\trabajo\\Capacitacion\\PrimerProyectoAndroid\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1,3,2",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "16,127,80",
+                        "endColumns": "63,40,46",
+                        "endOffsets": "75,163,122"
+                    },
+                    "to": {
+                        "startLines": "5,6,7",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "192,256,297",
+                        "endColumns": "63,40,46",
+                        "endOffsets": "251,292,339"
+                    }
+                }
+            ]
+        }
+    ]
+}
